@@ -1,0 +1,6 @@
+{
+  "name": "Ôn tập Lịch sử & Địa lí 8 – HK I",
+  "description": "Ứng dụng ôn tập trắc nghiệm tương tác, thẻ ghi nhớ và bảng tóm tắt đề cương cuối học kì I môn Lịch sử & Địa lí 8 (2026–2027).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

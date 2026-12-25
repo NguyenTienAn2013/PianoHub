@@ -1,0 +1,61 @@
+
+1. Thông số định dạng trang cơ bản (Page Setup)
+
+• Khổ giấy: A4 (210 x 297 mm), in dọc (Portrait).
+• Lề trang (Margins): Lề trên 1,5 – 2 cm; Lề dưới 1,5 – 2 cm; Lề trái 2 – 2,5 cm (để đóng tập lưu trữ); Lề phải 1,5 – 2 cm.
+• Phông chữ & Cỡ chữ: Sử dụng thống nhất phông Times New Roman, cỡ chữ 12pt hoặc 13pt (cỡ 13pt thường được ưu tiên cho cấp Tiểu học và THCS để học sinh dễ đọc).
+• Giãn dòng (Line spacing): 1.15 đến 1.3 lines; khoảng cách giữa các đoạn (Before/After) từ 3pt đến 6pt.
+
+2. Cấu trúc các phần trên trang đề thi
+
+
+A. Phần tiêu đề (Header) – Dùng bảng 2 cột không viền
+
+Chia đầu trang thành bảng 2 cột (ẩn đường viền) để căn chỉnh thẳng hàng:
+
+Cột trái (Cơ quan chủ quản & Trường)	Cột phải (Tên kỳ thi & Thông tin môn)
+PHÒNG GD&ĐT [TÊN HUYỆN/QUẬN] (hoặc SỞ GD&ĐT)
+TRƯỜNG THCS/THPT [TÊN TRƯỜNG]
+(Kẻ đường gạch ngang ngắn bên dưới)
+
+ĐỀ CHÍNH THỨC
+(Đề thi có ... trang)	KIỂM TRA CUỐI HỌC KÌ I (HOẶC II)
+NĂM HỌC 202... – 202...
+Môn: [TÊN MÔN] – Lớp: [...]
+Thời gian làm bài: ... phút (không kể thời gian phát đề)
+Mã đề: [101] (Đóng khung nếu có mã đề)
+
+A. Phần tiêu đề (Header) – Dùng bảng 2 cột không viềnExport to Sheets
+
+B. Khung thông tin học sinh (Tùy chọn nếu làm bài trực tiếp trên đề)
+
+Ngay dưới phần tiêu đề, tạo một khung bảng nhỏ gồm:
+• Họ và tên học sinh: ...................................................... Lớp: ................ SBD: ................
+• Bảng chấm điểm (nếu làm trên đề): Ô ghi Điểm (Bằng số / Bằng chữ) và Lời phê của giáo viên.
+
+C. Phần nội dung câu hỏi
+
+• Phân tách rõ các phần: Ghi rõ I. PHẦN TRẮC NGHIỆM (… điểm) và II. PHẦN TỰ LUẬN (… điểm) (in hoa, bôi đậm).
+• Cách trình bày câu hỏi trắc nghiệm:
+	• Từ khóa Câu 1:, Câu 2: phải bôi đậm.
+	• Các phương án A., B., C., D. cũng bôi đậm chữ cái và dấu chấm (ví dụ: A. Nội dung...).
+	• Mẹo căn hàng thẳng tắp: Dùng phím Tab (đặt Tab stop tại 0 cm, 4 cm, 8 cm, 12 cm) thay vì bấm dấu cách (Space) thủ công để các đáp án A, B, C, D thẳng hàng dọc qua các câu.
+		• Đáp án ngắn: Xếp 4 đáp án trên 1 hàng ngang.
+		• Đáp án trung bình: Xếp 2 hàng, mỗi hàng 2 đáp án (A, B ở trên; C, D ở dưới).
+		• Đáp án dài: Mỗi đáp án xuống 1 dòng riêng.
+• Hình ảnh và Công thức:
+	• Công thức Toán, Lý, Hóa nên gõ bằng trình soạn thảo công thức chuẩn (Equation trong Word hoặc MathType), tuyệt đối không dùng chữ cái thường ghép lại (ví dụ: không viết x2 mà phải viết x²).
+	• Hình vẽ hình học hoặc biểu đồ nên căn giữa hoặc đặt gọn sang bên phải câu hỏi (chế độ Square hoặc Tight), có chú thích rõ ràng (ví dụ: Hình 1).
+
+D. Phần kết thúc đề thi
+
+• Ngay dưới dòng cuối cùng của câu hỏi cuối cùng, căn giữa và in đậm dòng chữ: --- HẾT --- (hoặc ——— HẾT ———).
+• Bên dưới có thể ghi thêm dòng chữ in nghiêng nhỏ: (Thí sinh không được sử dụng tài liệu. Cán bộ coi thi không giải thích gì thêm).
+• Đánh số trang: Nếu đề có từ 2 trang trở lên, bắt buộc phải đánh số trang ở cuối trang (Footer) theo định dạng Trang 1/2, Trang 2/2 để tránh in thiếu hoặc thất lạc trang.
+
+3. Trình bày phần Đáp án và Hướng dẫn chấm (Trang riêng)
+
+Luôn tách phần đáp án sang một trang mới (Ctrl + Enter):
+• Tiêu đề: ĐÁP ÁN VÀ HƯỚNG DẪN CHẤM ĐỀ KIỂM TRA HỌC KÌ...
+• Phần Trắc nghiệm: Kẻ bảng ngang ghi rõ số câu và đáp án tương ứng (A, B, C, D), ghi chú rõ: Mỗi câu trả lời đúng được 0,25 điểm.
+• Phần Tự luận: Kẻ bảng gồm 3 cột: Câu / Ý | Nội dung cần đạt (Lời giải chi tiết) | Điểm. Chia nhỏ điểm đến từng bước giải (0,25đ) và ghi chú: Học sinh làm cách khác đúng vẫn cho điểm tối đa.
